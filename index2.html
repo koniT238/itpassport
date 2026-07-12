@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ITパスポート【ストラテジ】 確認問題集４</title>
+<style>
+    body {
+        font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f9f9f9;
+        margin: 0;
+        padding: 20px;
+    }
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+    }
+    h2 {
+        background-color: #ecf0f1;
+        padding: 10px 15px;
+        border-left: 5px solid #3498db;
+        color: #2980b9;
+        margin-top: 40px;
+    }
+    .question-block {
+        margin-bottom: 25px;
+        padding: 15px;
+        border: 1px solid #e0e0e0;
+        border-radius: 5px;
+        background-color: #fafafa;
+    }
+    .question-text {
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    .options {
+        list-style-type: none;
+        padding-left: 0;
+    }
+    .options li {
+        margin-bottom: 8px;
+    }
+    label {
+        cursor: pointer;
+        display: flex;
+        align-items: baseline;
+    }
+    input[type="radio"] {
+        margin-right: 10px;
+    }
+    .explanation {
+        margin-top: 15px;
+        padding: 12px;
+        border-radius: 5px;
+        font-size: 0.95em;
+        display: none;
+    }
+    .correct-ans {
+        background-color: #d4edda;
+        border: 1px solid #c3e6cb;
+        color: #155724;
+    }
+    .wrong-ans {
+        background-color: #f8d7da;
+        border: 1px solid #f5c6cb;
+        color: #721c24;
+    }
+    .btn-check {
+        display: block;
+        width: 100%;
+        padding: 15px;
+        font-size: 1.2em;
+        font-weight: bold;
+        color: #fff;
+        background-color: #3498db;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 40px;
+        transition: background-color 0.3s;
+    }
+    .btn-check:hover {
+        background-color: #2980b9;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>確認問題集</h1>
+    <form id="quiz-form">
+
+        <!-- １０－０５ -->
+        <section>
+            <h2>１０－０５　情報システム戦略と業務プロセス</h2>
+            <div class="question-block">
+                <div class="question-text">1. 企業の経営戦略に基づいて情報システムの方向性を定める計画を何といいますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_1" value="1"> システム監査</label></li>
+                    <li><label><input type="radio" name="q10_05_1" value="2"> 情報システム戦略</label></li>
+                    <li><label><input type="radio" name="q10_05_1" value="3"> 内部統制</label></li>
+                    <li><label><input type="radio" name="q10_05_1" value="4"> CRM</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">2. 業務の流れを根本から見直して大幅な改善を図る手法はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_2" value="1"> BPR</label></li>
+                    <li><label><input type="radio" name="q10_05_2" value="2"> ERP</label></li>
+                    <li><label><input type="radio" name="q10_05_2" value="3"> SCM</label></li>
+                    <li><label><input type="radio" name="q10_05_2" value="4"> CRM</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">3. 企業全体の業務プロセスを標準化し統合管理するシステムはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_3" value="1"> CRM</label></li>
+                    <li><label><input type="radio" name="q10_05_3" value="2"> SCM</label></li>
+                    <li><label><input type="radio" name="q10_05_3" value="3"> ERP</label></li>
+                    <li><label><input type="radio" name="q10_05_3" value="4"> SFA</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">4. 営業活動を支援するシステムはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_4" value="1"> ERP</label></li>
+                    <li><label><input type="radio" name="q10_05_4" value="2"> SCM</label></li>
+                    <li><label><input type="radio" name="q10_05_4" value="3"> CRM</label></li>
+                    <li><label><input type="radio" name="q10_05_4" value="4"> SFA</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">5. 顧客情報を管理し顧客との関係を強化するシステムどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_5" value="1"> CRM</label></li>
+                    <li><label><input type="radio" name="q10_05_5" value="2"> ERP</label></li>
+                    <li><label><input type="radio" name="q10_05_5" value="3"> SCM</label></li>
+                    <li><label><input type="radio" name="q10_05_5" value="4"> BPR</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">6. 調達から販売までの流れを最適化する仕組みはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_6" value="1"> BPR</label></li>
+                    <li><label><input type="radio" name="q10_05_6" value="2"> SCM</label></li>
+                    <li><label><input type="radio" name="q10_05_6" value="3"> SFA</label></li>
+                    <li><label><input type="radio" name="q10_05_6" value="4"> CRM</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">7. 業務を図で視覚的に表す目的として最も適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_7" value="1"> 不正防止のみ</label></li>
+                    <li><label><input type="radio" name="q10_05_7" value="2"> 人件費削減のみ</label></li>
+                    <li><label><input type="radio" name="q10_05_7" value="3"> 業務内容の把握</label></li>
+                    <li><label><input type="radio" name="q10_05_7" value="4"> 利益保証</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">8. 業務プロセス改善の目的はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_8" value="1"> 業務効率化</label></li>
+                    <li><label><input type="radio" name="q10_05_8" value="2"> 情報漏えい</label></li>
+                    <li><label><input type="radio" name="q10_05_8" value="3"> 品質低下</label></li>
+                    <li><label><input type="radio" name="q10_05_8" value="4"> 業務増加</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">9. 経営資源を有効利用するために業務を標準化する利点はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_9" value="1"> 作業品質のばらつき減少</label></li>
+                    <li><label><input type="radio" name="q10_05_9" value="2"> リスク増加</label></li>
+                    <li><label><input type="radio" name="q10_05_9" value="3"> コスト増加</label></li>
+                    <li><label><input type="radio" name="q10_05_9" value="4"> 顧客減少</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">10. 企業間で電子的に受発注データを交換する仕組みはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_10" value="1"> RFID</label></li>
+                    <li><label><input type="radio" name="q10_05_10" value="2"> OCR</label></li>
+                    <li><label><input type="radio" name="q10_05_10" value="3"> EDI</label></li>
+                    <li><label><input type="radio" name="q10_05_10" value="4"> VPN</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">11. システム化の目的として不適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_11" value="1"> 業務効率化</label></li>
+                    <li><label><input type="radio" name="q10_05_11" value="2"> 情報共有</label></li>
+                    <li><label><input type="radio" name="q10_05_11" value="3"> コスト削減</label></li>
+                    <li><label><input type="radio" name="q10_05_11" value="4"> 手作業の増加</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">12. 顧客情報と営業活動情報を連携して活用する仕組みに最も関連するのはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_12" value="1"> SFAとCRM</label></li>
+                    <li><label><input type="radio" name="q10_05_12" value="2"> ERPとSCM</label></li>
+                    <li><label><input type="radio" name="q10_05_12" value="3"> OCRとRFID</label></li>
+                    <li><label><input type="radio" name="q10_05_12" value="4"> VRとAR</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">13. 業務フロー図を作成する主な目的はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_13" value="1"> 売上予測</label></li>
+                    <li><label><input type="radio" name="q10_05_13" value="2"> 業務の可視化</label></li>
+                    <li><label><input type="radio" name="q10_05_13" value="3"> 株価向上</label></li>
+                    <li><label><input type="radio" name="q10_05_13" value="4"> 人事評価</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">14. システム導入前に現状業務を分析する理由はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_14" value="1"> 開発期間延長</label></li>
+                    <li><label><input type="radio" name="q10_05_14" value="2"> 不要機能追加</label></li>
+                    <li><label><input type="radio" name="q10_05_14" value="3"> 課題の明確化</label></li>
+                    <li><label><input type="radio" name="q10_05_14" value="4"> 保守費用増加</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">15. 営業担当者の日報や商談情報を管理するシステムはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_15" value="1"> ERP</label></li>
+                    <li><label><input type="radio" name="q10_05_15" value="2"> SCM</label></li>
+                    <li><label><input type="radio" name="q10_05_15" value="3"> CRM</label></li>
+                    <li><label><input type="radio" name="q10_05_15" value="4"> SFA</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">16. 受注から出荷までの業務全体を見直して効率化する考え方はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_16" value="1"> BPR</label></li>
+                    <li><label><input type="radio" name="q10_05_16" value="2"> KPI</label></li>
+                    <li><label><input type="radio" name="q10_05_16" value="3"> KGI</label></li>
+                    <li><label><input type="radio" name="q10_05_16" value="4"> CSR</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">17. 全社最適の視点で業務を見直す考え方として適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_17" value="1"> 部門最適</label></li>
+                    <li><label><input type="radio" name="q10_05_17" value="2"> 個人最適</label></li>
+                    <li><label><input type="radio" name="q10_05_17" value="3"> 全体最適</label></li>
+                    <li><label><input type="radio" name="q10_05_17" value="4"> 局所最適</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">18. 業務システムの導入効果として期待できるものどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_18" value="1"> 入力ミス削減</label></li>
+                    <li><label><input type="radio" name="q10_05_18" value="2"> 情報共有阻害</label></li>
+                    <li><label><input type="radio" name="q10_05_18" value="3"> 業務停滞</label></li>
+                    <li><label><input type="radio" name="q10_05_18" value="4"> 重複作業増加</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">19. ERP導入の目的として適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_19" value="1"> 顧客関係管理</label></li>
+                    <li><label><input type="radio" name="q10_05_19" value="2"> 経営資源の統合管理</label></li>
+                    <li><label><input type="radio" name="q10_05_19" value="3"> 営業支援</label></li>
+                    <li><label><input type="radio" name="q10_05_19" value="4"> 市場分析</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">20. 企業活動の流れを整理して改善点を探すことを何といいますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_05_20" value="1"> 業務分析</label></li>
+                    <li><label><input type="radio" name="q10_05_20" value="2"> リスク分析</label></li>
+                    <li><label><input type="radio" name="q10_05_20" value="3"> 財務分析</label></li>
+                    <li><label><input type="radio" name="q10_05_20" value="4"> 市場分析</label></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- １０－０６ -->
+        <section>
+            <h2>１０－０６　マーケティング戦略</h2>
+            <div class="question-block">
+                <div class="question-text">1. 市場は共通の特徴ごとに分類することを何といいますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_1" value="1"> ターゲティング</label></li>
+                    <li><label><input type="radio" name="q10_06_1" value="2"> ポジショニング</label></li>
+                    <li><label><input type="radio" name="q10_06_1" value="3"> セグメンテーション</label></li>
+                    <li><label><input type="radio" name="q10_06_1" value="4"> ブランディング</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">2. 細分化した市場の中から狙う市場を決定することを何といいますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_2" value="1"> ターゲティング</label></li>
+                    <li><label><input type="radio" name="q10_06_2" value="2"> ポジショニング</label></li>
+                    <li><label><input type="radio" name="q10_06_2" value="3"> セグメンテーション</label></li>
+                    <li><label><input type="radio" name="q10_06_2" value="4"> CRM</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">3. 競合との差別化を図るための市場での位置づけを何といいますか。単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_3" value="1"> セグメンテーション</label></li>
+                    <li><label><input type="radio" name="q10_06_3" value="2"> ターゲティング</label></li>
+                    <li><label><input type="radio" name="q10_06_3" value="3"> CRM</label></li>
+                    <li><label><input type="radio" name="q10_06_3" value="4"> ポジショニング</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">4. 4PのPに含まれないものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_4" value="1"> Product</label></li>
+                    <li><label><input type="radio" name="q10_06_4" value="2"> Promotion</label></li>
+                    <li><label><input type="radio" name="q10_06_4" value="3"> Position</label></li>
+                    <li><label><input type="radio" name="q10_06_4" value="4"> Price</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">5. 4PのPlaceは何を表しますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_5" value="1"> 流通</label></li>
+                    <li><label><input type="radio" name="q10_06_5" value="2"> 製品</label></li>
+                    <li><label><input type="radio" name="q10_06_5" value="3"> 価格</label></li>
+                    <li><label><input type="radio" name="q10_06_5" value="4"> 販売促進</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">6. 顧客満足度を表す略語はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_6" value="1"> ROI</label></li>
+                    <li><label><input type="radio" name="q10_06_6" value="2"> CS</label></li>
+                    <li><label><input type="radio" name="q10_06_6" value="3"> KPI</label></li>
+                    <li><label><input type="radio" name="q10_06_6" value="4"> ERP</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">7. POSシステムの活用例として適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_7" value="1"> 勤怠管理</label></li>
+                    <li><label><input type="radio" name="q10_06_7" value="2"> 財務会計</label></li>
+                    <li><label><input type="radio" name="q10_06_7" value="3"> 売れ筋商品の分析</label></li>
+                    <li><label><input type="radio" name="q10_06_7" value="4"> 給与計算</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">8. 購入履歴から顧客の購買傾向を分析する手法はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_8" value="1"> データマイニング</label></li>
+                    <li><label><input type="radio" name="q10_06_8" value="2"> OJT</label></li>
+                    <li><label><input type="radio" name="q10_06_8" value="3"> BCP</label></li>
+                    <li><label><input type="radio" name="q10_06_8" value="4"> 内部監査</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">9.ブランド戦略の主な目的はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_9" value="1"> 商品の差別化</label></li>
+                    <li><label><input type="radio" name="q10_06_9" value="2"> 在庫削減</label></li>
+                    <li><label><input type="radio" name="q10_06_9" value="3"> 業務効率化</label></li>
+                    <li><label><input type="radio" name="q10_06_9" value="4"> ガバナンス強化</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">10. 販売促進活動を意味する4Pの要素はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_10" value="1"> Product</label></li>
+                    <li><label><input type="radio" name="q10_06_10" value="2"> Place</label></li>
+                    <li><label><input type="radio" name="q10_06_10" value="3"> Promotion</label></li>
+                    <li><label><input type="radio" name="q10_06_10" value="4"> Price</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">11. インターネット広告の特徴そして適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_11" value="1"> 効果測定がしやすい</label></li>
+                    <li><label><input type="radio" name="q10_06_11" value="2"> データ取得不可</label></li>
+                    <li><label><input type="radio" name="q10_06_11" value="3"> 対象者不明</label></li>
+                    <li><label><input type="radio" name="q10_06_11" value="4"> 即時配信不可</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">12. 顧客が商品を認知し購入するまでの流れを示すモデルはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_12" value="1"> SWOT</label></li>
+                    <li><label><input type="radio" name="q10_06_12" value="2"> AIDMA</label></li>
+                    <li><label><input type="radio" name="q10_06_12" value="3"> PPM</label></li>
+                    <li><label><input type="radio" name="q10_06_12" value="4"> PDCA</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">13. ROIの説明として適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_13" value="1"> 顧客満足度</label></li>
+                    <li><label><input type="radio" name="q10_06_13" value="2"> 投資利益率</label></li>
+                    <li><label><input type="radio" name="q10_06_13" value="3"> 市場占有率</label></li>
+                    <li><label><input type="radio" name="q10_06_13" value="4"> ブランド価値</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">14. 企業と消費者の取引を表すのはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_14" value="1"> BtoB</label></li>
+                    <li><label><input type="radio" name="q10_06_14" value="2"> BtoG</label></li>
+                    <li><label><input type="radio" name="q10_06_14" value="3"> BtoC</label></li>
+                    <li><label><input type="radio" name="q10_06_14" value="4"> CtoC</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">15. 企業同士の取引を表すものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_15" value="1"> BtoB</label></li>
+                    <li><label><input type="radio" name="q10_06_15" value="2"> BtoC</label></li>
+                    <li><label><input type="radio" name="q10_06_15" value="3"> CtoC</label></li>
+                    <li><label><input type="radio" name="q10_06_15" value="4"> GtoB</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">16. ネットオークションはどの取引形態ですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_16" value="1"> BtoB</label></li>
+                    <li><label><input type="radio" name="q10_06_16" value="2"> BtoC</label></li>
+                    <li><label><input type="radio" name="q10_06_16" value="3"> GtoC</label></li>
+                    <li><label><input type="radio" name="q10_06_16" value="4"> CtoC</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">17. 顧客の年齢・性別などで市場を分類する基準はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_17" value="1"> 地理的変数</label></li>
+                    <li><label><input type="radio" name="q10_06_17" value="2"> 行動変数</label></li>
+                    <li><label><input type="radio" name="q10_06_17" value="3"> 人口統計変数</label></li>
+                    <li><label><input type="radio" name="q10_06_17" value="4"> 心理的変数</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">18. SNSマーケティングの特徴はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_18" value="1"> 情報拡散力が高い</label></li>
+                    <li><label><input type="radio" name="q10_06_18" value="2"> 情報共有できない</label></li>
+                    <li><label><input type="radio" name="q10_06_18" value="3"> 顧客と交流できない</label></li>
+                    <li><label><input type="radio" name="q10_06_18" value="4"> 効果測定不可能</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">19. リピーターを増やすために重要な考え方はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_19" value="1"> CS向上</label></li>
+                    <li><label><input type="radio" name="q10_06_19" value="2"> 在庫削減</label></li>
+                    <li><label><input type="radio" name="q10_06_19" value="3"> 資産運用</label></li>
+                    <li><label><input type="radio" name="q10_06_19" value="4"> 内部監査</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">20. 顧客データを活用して関係強化を図る仕組みはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_06_20" value="1"> ERP</label></li>
+                    <li><label><input type="radio" name="q10_06_20" value="2"> CRM</label></li>
+                    <li><label><input type="radio" name="q10_06_20" value="3"> SCM</label></li>
+                    <li><label><input type="radio" name="q10_06_20" value="4"> RFID</label></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- １０－０７ -->
+        <section>
+            <h2>１０－０７　技術戦略</h2>
+            <div class="question-block">
+                <div class="question-text">1. 企業が研究開発や技術活用の方針を定める戦略はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_1" value="1"> 財務戦略</label></li>
+                    <li><label><input type="radio" name="q10_07_1" value="2"> 技術戦略</label></li>
+                    <li><label><input type="radio" name="q10_07_1" value="3"> マーケティング戦略</label></li>
+                    <li><label><input type="radio" name="q10_07_1" value="4"> 人事戦略</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">2. R&Dの意味として適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_2" value="1"> 顧客管理</label></li>
+                    <li><label><input type="radio" name="q10_07_2" value="2"> 財務管理</label></li>
+                    <li><label><input type="radio" name="q10_07_2" value="3"> 研究開発</label></li>
+                    <li><label><input type="radio" name="q10_07_2" value="4"> 生産管理</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">3. 企業と大学が協力して研究開発を行うことを何といいますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_3" value="1"> 産学連携</label></li>
+                    <li><label><input type="radio" name="q10_07_3" value="2"> M&A</label></li>
+                    <li><label><input type="radio" name="q10_07_3" value="3"> BPR</label></li>
+                    <li><label><input type="radio" name="q10_07_3" value="4"> ベンチマーキング</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">4. 技術革新を意味する用語はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_4" value="1"> ガバナンス</label></li>
+                    <li><label><input type="radio" name="q10_07_4" value="2"> イノベーション</label></li>
+                    <li><label><input type="radio" name="q10_07_4" value="3"> コンプライアンス</label></li>
+                    <li><label><input type="radio" name="q10_07_4" value="4"> モニタリング</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">5. 発明を一定期間保護する権利はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_5" value="1"> 商標権</label></li>
+                    <li><label><input type="radio" name="q10_07_5" value="2"> 著作権</label></li>
+                    <li><label><input type="radio" name="q10_07_5" value="3"> 特許権</label></li>
+                    <li><label><input type="radio" name="q10_07_5" value="4"> 意匠権</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">6. 商品のロゴやブランド名を保護する権利はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_6" value="1"> 商標権</label></li>
+                    <li><label><input type="radio" name="q10_07_6" value="2"> 特許権</label></li>
+                    <li><label><input type="radio" name="q10_07_6" value="3"> 意匠権</label></li>
+                    <li><label><input type="radio" name="q10_07_6" value="4"> 著作権</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">7. 商品のデザインを保護する権利はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_7" value="1"> 著作権</label></li>
+                    <li><label><input type="radio" name="q10_07_7" value="2"> 特許権</label></li>
+                    <li><label><input type="radio" name="q10_07_7" value="3"> 意匠権</label></li>
+                    <li><label><input type="radio" name="q10_07_7" value="4"> 実用新案権</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">8. 小説や音楽などの著作物を保護する権利はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_8" value="1"> 商標権</label></li>
+                    <li><label><input type="radio" name="q10_07_8" value="2"> 意匠権</label></li>
+                    <li><label><input type="radio" name="q10_07_8" value="3"> 特許権</label></li>
+                    <li><label><input type="radio" name="q10_07_8" value="4"> 著作権</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">9. 技術経営を表す略語はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_9" value="1"> KPI</label></li>
+                    <li><label><input type="radio" name="q10_07_9" value="2"> ERP</label></li>
+                    <li><label><input type="radio" name="q10_07_9" value="3"> MOT</label></li>
+                    <li><label><input type="radio" name="q10_07_9" value="4"> CRM</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">10. MOTの説明として適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_10" value="1"> 顧客管理手法</label></li>
+                    <li><label><input type="radio" name="q10_07_10" value="2"> 技術を経営に活用する考え方</label></li>
+                    <li><label><input type="radio" name="q10_07_10" value="3"> 財務分析手法</label></li>
+                    <li><label><input type="radio" name="q10_07_10" value="4"> 監査手法</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">11. 技術ロードマップを作成する主な目的はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_11" value="1"> 技術開発の計画を明確にする</label></li>
+                    <li><label><input type="radio" name="q10_07_11" value="2"> 法令を管理する</label></li>
+                    <li><label><input type="radio" name="q10_07_11" value="3"> 会計監査を行う</label></li>
+                    <li><label><input type="radio" name="q10_07_11" value="4"> 人事評価を行う</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">12. 外部企業や大学などと協力して技術開発を行う考え方はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_12" value="1"> クローズドイノベーション</label></li>
+                    <li><label><input type="radio" name="q10_07_12" value="2"> オープンイノベーション</label></li>
+                    <li><label><input type="radio" name="q10_07_12" value="3"> BPR</label></li>
+                    <li><label><input type="radio" name="q10_07_12" value="4"> ERP</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">13. オープンイノベーションと反対の考え方はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_13" value="1"> クローズドイノベーション</label></li>
+                    <li><label><input type="radio" name="q10_07_13" value="2"> BRP</label></li>
+                    <li><label><input type="radio" name="q10_07_13" value="3"> MOT</label></li>
+                    <li><label><input type="radio" name="q10_07_13" value="4"> CRM</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">14. 企業が研究開発投資を行う主な目的はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_14" value="1"> 税金削減</label></li>
+                    <li><label><input type="radio" name="q10_07_14" value="2"> 人員削減</label></li>
+                    <li><label><input type="radio" name="q10_07_14" value="3"> 競争力強化</label></li>
+                    <li><label><input type="radio" name="q10_07_14" value="4"> 監査対応</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">15. 技術標準化の効果として適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_15" value="1"> 互換性向上</label></li>
+                    <li><label><input type="radio" name="q10_07_15" value="2"> 利用者減少</label></li>
+                    <li><label><input type="radio" name="q10_07_15" value="3"> 品質低下</label></li>
+                    <li><label><input type="radio" name="q10_07_15" value="4"> 市場縮小</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">16. 企業が保有する技術やノウハウを経営資源として活用する考え方はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_16" value="1"> ERP</label></li>
+                    <li><label><input type="radio" name="q10_07_16" value="2"> SCM</label></li>
+                    <li><label><input type="radio" name="q10_07_16" value="3"> MOT</label></li>
+                    <li><label><input type="radio" name="q10_07_16" value="4"> OJT</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">17. 技術ライフサイクルで市場が急速に拡大する段階はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_17" value="1"> 成長期</label></li>
+                    <li><label><input type="radio" name="q10_07_17" value="2"> 導入期</label></li>
+                    <li><label><input type="radio" name="q10_07_17" value="3"> 成熟期</label></li>
+                    <li><label><input type="radio" name="q10_07_17" value="4"> 衰退期</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">18. 企業が他社を買収して技術を獲得する方法はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_18" value="1"> 産学連携</label></li>
+                    <li><label><input type="radio" name="q10_07_18" value="2"> 標準化</label></li>
+                    <li><label><input type="radio" name="q10_07_18" value="3"> M&A</label></li>
+                    <li><label><input type="radio" name="q10_07_18" value="4"> MOT</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">19. 知的財産として適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_19" value="1"> 売上高</label></li>
+                    <li><label><input type="radio" name="q10_07_19" value="2"> 特許権</label></li>
+                    <li><label><input type="radio" name="q10_07_19" value="3"> 在庫</label></li>
+                    <li><label><input type="radio" name="q10_07_19" value="4"> 現金</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">20. 技術戦略の最終的な目的として最も適切なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q10_07_20" value="1"> 会議回数の増加</label></li>
+                    <li><label><input type="radio" name="q10_07_20" value="2"> 書類作成の増加</label></li>
+                    <li><label><input type="radio" name="q10_07_20" value="3"> 技術による競争優位の確立</label></li>
+                    <li><label><input type="radio" name="q10_07_20" value="4"> 人員増加</label></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 答え合わせボタン -->
+        <button type="button" id="btn-check" class="btn-check">答え合わせ</button>
+
+    </form>
+</div>
+
+<script>
+    const answerData = {
+        // １０－０５
+        "q10_05_1": { correct: "2", explanation: "情報システム戦略は、経営戦略を実現するために情報システムをどのように活用するかを定める戦略です。" },
+        "q10_05_2": { correct: "1", explanation: "BPR(Business Process Reengineering)は業務プロセスを抜本的に改革する手法です。" },
+        "q10_05_3": { correct: "3", explanation: "ERPは会計、人事、生産などの業務を統合管理します。" },
+        "q10_05_4": { correct: "4", explanation: "SFA(Sales Force Automation)は営業支援システムです。" },
+        "q10_05_5": { correct: "1", explanation: "CRMは顧客との関係を管理します。" },
+        "q10_05_6": { correct: "2", explanation: "SCMは供給連鎖全体を最適化します。" },
+        "q10_05_7": { correct: "3", explanation: "業務フロー図は業務の流れを可視化し改善に役立てます。" },
+        "q10_05_8": { correct: "1", explanation: "無駄な作業を削減し、生産性向上を目指します" },
+        "q10_05_9": { correct: "1", explanation: "業務の標準化とは、担当者によって作業方法が異ならないように業務手順を統一することです。" },
+        "q10_05_10": { correct: "3", explanation: "EDI(Electronic Data Interchange)は電子データ交換です。" },
+        "q10_05_11": { correct: "4", explanation: "システム化とは、コンピュータや情報システムを利用して業務を改善することです。" },
+        "q10_05_12": { correct: "1", explanation: "SFA(営業支援システム)は営業活動を管理し、CRM(顧客関係管理)は顧客との関係を管理します。" },
+        "q10_05_13": { correct: "2", explanation: "業務フロー図は、「誰が」「いつ」「何を」「どの順序で」行うかを図で表します。業務の問題点や無駄を発見しやすくなります。" },
+        "q10_05_14": { correct: "3", explanation: "システム化は目的ではなく手段です。まず現状業務を分析し、「どこに課題があるか」「何を改善したいか」を明確にしてからシステム化を検討します。" },
+        "q10_05_15": { correct: "4", explanation: "SFA(Sales Force Automation)は営業支援システムです。" },
+        "q10_05_16": { correct: "1", explanation: "BPRは業務プロセスそのものを抜本的に見直します。" },
+        "q10_05_17": { correct: "3", explanation: "全体最適は会社全体の利益を重視。部門最適は各部署だけが効率化。" },
+        "q10_05_18": { correct: "1", explanation: "システム化によって「自動入力」「チェック機能」「データ共有」が可能になるため、人為的ミスを減らせます。" },
+        "q10_05_19": { correct: "2", explanation: "ERPは「会計」「人事」「生産」「販売」など企業全体の情報を統合管理する仕組みです。" },
+        "q10_05_20": { correct: "1", explanation: "業務分析では、「現状の業務を把握」「問題点を特定」「改善策を検討」します。" },
+
+        // １０－０６
+        "q10_06_1": { correct: "3", explanation: "セグメンテーション(Segmentation)は市場細分化です。年齢・性別などで顧客をグループ分けします。" },
+        "q10_06_2": { correct: "1", explanation: "ターゲティング(Targeting)は標的市場の選定です。細分化した市場から狙う顧客層を決めます。" },
+        "q10_06_3": { correct: "4", explanation: "ポジショニングは市場における立ち位置を決めることです。" },
+        "q10_06_4": { correct: "3", explanation: "4Pは「Product(製品)」「Price(価格)」「Place(流通)」「Promotion(販売促進)」です。" },
+        "q10_06_5": { correct: "1", explanation: "Placeは販売経路や流通チャネルを表します。" },
+        "q10_06_6": { correct: "2", explanation: "CS(Customer Satisfaction)は顧客満足度です。満足度が高いほどリピーター獲得につながります" },
+        "q10_06_7": { correct: "3", explanation: "POSシステムは販売時点情報管理システムです。取得できる情報は「いつ」「どこで」「何が」「いくつ」売れたか。売れ筋分析に活用されます。" },
+        "q10_06_8": { correct: "1", explanation: "データマイニングは大量データから有用な傾向を発見する技術です。" },
+        "q10_06_9": { correct: "1", explanation: "ブランド戦略は競合商品との差別化を図るために行います。" },
+        "q10_06_10": { correct: "3", explanation: "Promotionは「広告」「CM」「SNS発信」「キャンペーン」などの販売促進活動です。" },
+        "q10_06_11": { correct: "1", explanation: "Web広告では「クリック数」「表示回数」「購入率」などを数値で測定できます。" },
+        "q10_06_12": { correct: "2", explanation: "AIDMAは「Attention(注意)」「Interest(興味)」「Desire(欲求)」「Memory(記憶)」「Action(購買)」" },
+        "q10_06_13": { correct: "2", explanation: "ROI(Return On Investment)は投資したお金に対してどれだけ利益を得たかを表します。" },
+        "q10_06_14": { correct: "3", explanation: "BtoC(Business to Consumer)企業ー＞個人消費者の取引です。" },
+        "q10_06_15": { correct: "1", explanation: "BtoB(Business to Business)企業間取引です。" },
+        "q10_06_16": { correct: "4", explanation: "CtoC(Consumer to Consumer)は個人同士の取引です。" },
+        "q10_06_17": { correct: "3", explanation: "人口統計変数(デモグラフィック)は「年齢」「性別」「職業」「所得」などで市場を分類します。" },
+        "q10_06_18": { correct: "1", explanation: "X、Instagram、TikTokなどでは利用者による拡散が期待できます。。" },
+        "q10_06_19": { correct: "1", explanation: "顧客満足度(CS)が高いほど、再購入や継続利用につながります。" },
+        "q10_06_20": { correct: "2", explanation: "CRM(Customer Relationship Management)は顧客情報を活用して「顧客満足向上」「リピーター獲得」「売上向上」を目指す仕組みです。" },
+ 
+        // １０－０７ 
+        "q10_07_1": { correct: "2", explanation: "技術戦略とは、企業が将来にわたって競争力を維持・向上するために、どのような技術を開発・導入・活用するかを決める戦略です。" },
+        "q10_07_2": { correct: "3", explanation: "R&DはResearch and Development(研究開発)の略です。新製品や新技術を生み出すために行う活動を指します。" },
+        "q10_07_3": { correct: "1", explanation: "産学連携とは、「企業の実践力」「大学の研究力」を組み合わせて新技術の開発を進める取り組みです。近年はAIや医療分野で多く行われています。" },
+        "q10_07_4": { correct: "2", explanation: "イノベーション(Innovation)は技術革新です。単なる改良ではなく、新しい価値を生み出すことを意味します" },
+        "q10_07_5": { correct: "3", explanation: "特許権は発明を保護する権利です。" },
+        "q10_07_6": { correct: "1", explanation: "商標権は、「商品名」「ロゴ」「ブランド名」を保護します。" },
+        "q10_07_7": { correct: "3", explanation: "意匠権は製品の見た目(デザイン)を保護します。" },
+        "q10_07_8": { correct: "4", explanation: "著作権は創作された著作物を保護します。" },
+        "q10_07_9": { correct: "3", explanation: "MOT(Management of Technology)は技術経営です。技術を経営戦略に結び付けて企業価値を高める考え方です" },
+        "q10_07_10": { correct: "2", explanation: "優れた技術を持っていても利益につながらなければ意味がありません。MOTは「技術をどのように経営へ生かすか」を重視します" },
+        "q10_07_11": { correct: "1", explanation: "技術ロードマップは「いつ」「どの技術を」「どの段階で開発するか」を示した計画表です。研究開発の方向性を共有できます。" },
+        "q10_07_12": { correct: "2", explanation: "オープンイノベーションは、社外の技術や知識も積極的に活用して新しい価値を生み出す考え方です。" },
+        "q10_07_13": { correct: "1", explanation: "クローズドイノベーションは、研究開発を基本的に自社だけで行う考え方です。" },
+        "q10_07_14": { correct: "3", explanation: "研究開発によって「新製品開発」「技術革新」「他社との差別化」が可能になります。" },
+        "q10_07_15": { correct: "1", explanation: "標準化により異なるメーカーの製品同士でも利用可能になります。" },
+        "q10_07_16": { correct: "3", explanation: "MOTは「技術 × 経営」を結び付ける考え方です。" },
+        "q10_07_17": { correct: "1", explanation: "技術ライフサイクル「導入期」「成長期」「成熟期」「衰退期」成長期は需要が急増する時期です。" },
+        "q10_07_18": { correct: "3", explanation: "M&A(企業の合併・買収)により、必要な技術やノウハウを短期間で獲得できます。" },
+        "q10_07_19": { correct: "2", explanation: "知的財産とは、人間の知的活動によって生み出された価値です。特許権は代表的な知的財産権です。" },
+        "q10_07_20": { correct: "3", explanation: "技術戦略の目的は、優れた技術を活用して競争優位を築き、企業の成長につなげることです。" }
+
+    };
+
+    document.getElementById('btn-check').addEventListener('click', function() {
+        let score = 0;
+        let total = Object.keys(answerData).length;
+        const questionBlocks = document.querySelectorAll('.question-block');
+
+        questionBlocks.forEach(block => {
+            const radio = block.querySelector('input[type="radio"]');
+            if (!radio) return;
+
+            const questionName = radio.name;
+            const data = answerData[questionName];
+            if (!data) return;
+
+            const selectedOption = block.querySelector(`input[name="${questionName}"]:checked`);
+            let explanationDiv = block.querySelector('.explanation');
+            if (!explanationDiv) {
+                explanationDiv = document.createElement('div');
+                explanationDiv.className = 'explanation';
+                block.appendChild(explanationDiv);
+            }
+
+            if (selectedOption) {
+                if (selectedOption.value === data.correct) {
+                    explanationDiv.innerHTML = `<strong> 正解！</strong><br>${data.explanation}`;
+                    explanationDiv.className = 'explanation correct-ans';
+                    score++;
+                } else {
+                    const correctLabelText = block.querySelector(`input[name="${questionName}"][value="${data.correct}"]`).parentElement.textContent.trim();
+                    explanationDiv.innerHTML = `<strong> 不正解...</strong> 正解は「${correctLabelText}」です。<br>${data.explanation}`;
+                    explanationDiv.className = 'explanation wrong-ans';
+                }
+            } else {
+                const correctLabelText = block.querySelector(`input[name="${questionName}"][value="${data.correct}"]`).parentElement.textContent.trim();
+                explanationDiv.innerHTML = `<strong> 未選択です。</strong> 正解は「${correctLabelText}」です。<br>${data.explanation}`;
+                explanationDiv.className = 'explanation wrong-ans';
+            }
+            explanationDiv.style.display = 'block';
+        });
+
+        alert(`答え合わせが完了しました！\n全 ${total} 問中、${score} 問 正解です。`);
+    });
+</script>
+
+</body>
+</html>
